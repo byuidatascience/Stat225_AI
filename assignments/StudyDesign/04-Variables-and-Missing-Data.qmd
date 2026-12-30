@@ -1,0 +1,77 @@
+---
+title: 'Designing the Study 4: Variables and Missing Data'
+execute:
+  echo: true
+  error: true
+  warning: false
+knitr:
+  opts_chunk:
+    message: false
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---
+
+# Purpose
+
+This activity helps you decide what data a study should collect and classify each variable as categorical or quantitative.
+
+## Scenario
+
+A college wants to understand whether commuting affects students' arrival times and their experiences in class.
+
+Propose at least five variables the college could collect. Include information about the students, their commute, and their class experience.
+
+For each variable, answer the three questions below. You can use this format:
+
+**Example variable: commute time**
+
+- What would be recorded? The number of minutes it takes a student to travel to campus.
+- What type of variable is it? Quantitative.
+- What are the units or possible categories? Minutes.
+
+Now create five of your own:
+
+**Variable 1:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 2:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 3:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 4:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 5:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+
+## Check your classifications
+
+For each variable you listed:
+
+1. If it is categorical, list several possible categories.
+2. If it is quantitative, describe what number would be recorded and what the units would be.
+3. Explain why a student ID number should usually be treated as a categorical label rather than a quantitative measurement.
+
+## What is missing?
+
+What important information might not be available in the college's existing records? Explain how collecting that information could improve the study.

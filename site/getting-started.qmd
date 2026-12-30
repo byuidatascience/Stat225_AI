@@ -1,0 +1,143 @@
+---
+title: "Getting started"
+---
+
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">S</span><span>STAT 225</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a class="active" href="getting-started.html">Getting started</a>
+<a href="unit-1.html">Unit 1 - Design</a>
+<a href="unit-2.html">Unit 2 - Data</a>
+</nav>
+</header>
+
+<main class="lesson">
+<div class="lesson-kicker">START HERE - YOUR STATISTICS WORKSPACE</div>
+<h1>Set up your<br><em>toolkit.</em></h1>
+<p class="lesson-intro">Use the tabs to prepare your technology and your R environment before Unit 1. You do not need programming experience to begin.</p>
+
+<div class="start-tabs" role="tablist" aria-label="Getting started topics">
+<button class="start-tab active" id="technology-tab" type="button" role="tab" aria-selected="true" aria-controls="technology-panel">Technology setup</button>
+<button class="start-tab" id="r-tab" type="button" role="tab" aria-selected="false" aria-controls="r-panel">R setup</button>
+</div>
+
+<section class="tab-panel" id="technology-panel" role="tabpanel" aria-labelledby="technology-tab">
+<h2>Install R</h2>
+<p><strong>R</strong> is the program that performs the calculations and creates graphs for this course. Download it from the <a href="https://cran.r-project.org/">R Project / CRAN</a>. CRAN is the website that distributes R. Choose the download for your operating system, open the installer, and accept the standard options.</p>
+<p>After installation, open the R application. The <strong>R Console</strong> is the area where you type R commands and see results. Click in the Console, type the command below, and press Enter.</p>
+<pre><code>version</code></pre>
+<p>You should see information about the version of R installed on your computer. If nothing happens, make sure you pressed Enter while the cursor was in the R Console.</p>
+
+<h2>Install Positron</h2>
+<p><strong>Positron</strong> is the editor where you will write R code. It does not replace R, so install R first. Download <a href="https://positron.posit.co/download/">Positron</a>, open the installer, and follow the installation steps.</p>
+<p>Open Positron and look for the menu that chooses which R installation to use. This is sometimes called the <strong>interpreter selector</strong>; it means &ldquo;the menu where Positron chooses the program that runs your code.&rdquo; Choose R. If R does not appear, close and reopen Positron, then check that R was installed first.</p>
+
+<h2>Sign in to ChatGPT EDU</h2>
+<p>Use the official <a href="https://www.byui.edu/ai/tools/chatgpt">BYU-Idaho ChatGPT EDU instructions</a> to sign in through the Church Educational System (CES):</p>
+<ol>
+<li>Open <a href="https://chatgpt.com/">ChatGPT</a> and choose <strong>Log in</strong>, not &ldquo;Sign up for free.&rdquo;</li>
+<li>Enter your BYU-Idaho email address, such as <code>USERNAME@byui.edu</code>.</li>
+</ol>
+<p class="setup-note">__NOTE:__ Your username may be different from your BYU-Idaho email address. If you do not know your username, visit <a href="https://web.byui.edu/account">web.byui.edu/account</a>.</p>
+<ol start="3">
+<li>Choose <strong>Church Educational System</strong>, then choose <strong>Use BYU-Idaho</strong>.</li>
+<li>After signing in, check that you are in the CES/EDU workspace. A workspace is the account area where your conversations and settings are stored.</li>
+</ol>
+
+<div class="callout">
+<b>Protect private information</b>
+<p>Do not paste private student records, medical information, passwords, or identifying information into ChatGPT. Review every AI response for accuracy.</p>
+</div>
+
+<h2>Set up Codex in Positron</h2>
+<p><strong>Codex</strong> is the coding assistant used in this course. An <strong>extension</strong> is an add-on that gives Positron an additional tool.</p>
+<ol>
+<li>Open Positron. On the far-left vertical row of icons, select the <strong>Extensions</strong> icon, which looks like four small squares: <span class="extensions-thumb" role="img" aria-label="Thumbnail of the Positron Extensions icon"><i></i><i></i><i></i><i></i></span><small class="thumbnail-caption">Extensions icon: four small squares</small></li>
+<li>In the Extensions search box, type <code>Codex</code>.</li>
+<li>Choose the official <strong>Codex - OpenAI</strong> extension. Check that OpenAI is listed as the publisher, then click <strong>Install</strong>.</li>
+<li>Open the Codex sidebar. A sidebar is the panel that opens along the side of the editor. If you cannot find it, open the <strong>Command Palette</strong> by pressing <code>Ctrl+Shift+P</code> on Windows or <code>Cmd+Shift+P</code> on Mac, then search for <code>Codex: Open Codex Sidebar</code>.</li>
+<li>Sign in with the same ChatGPT account connected to your BYU-Idaho EDU access.</li>
+<li>Open the STAT 225 course folder in Positron: choose <strong>File &rarr; Open Folder</strong>, select the course folder, and click <strong>Select Folder</strong>.</li>
+</ol>
+<p>See the <a href="https://learn.chatgpt.com/docs/ide">official Codex IDE guide</a> if the extension or sign-in screen looks different.</p>
+
+<h2>Run your first R test</h2>
+<p>In Positron, choose <strong>File &rarr; New File</strong>, create an R file, and save it with a name such as <code>first-test.R</code>. Type the two lines below into the file. To run a line, place your cursor on it and press <code>Ctrl+Enter</code> on Windows or <code>Cmd+Enter</code> on Mac.</p>
+<pre><code>numbers &lt;- c(2, 4, 6, 8)<br>mean(numbers)</code></pre>
+<p>The first line stores four numbers in an object named <code>numbers</code>. The second line calculates their mean, or average. You should see:</p>
+<pre><code>[1] 5</code></pre>
+<p>Then ask Codex: &ldquo;Explain this code using introductory statistics language. Do not add packages or rewrite the code.&rdquo;</p>
+
+<section class="investigation">
+<div class="lesson-kicker">SETUP CHECKLIST</div>
+<h2>You are ready when you can:</h2>
+<div class="question-list">
+<p><b>R</b> Open R and see a result after running <code>version</code>.</p>
+<p><b>Positron</b> Open an R file and run code with <code>Ctrl+Enter</code> or <code>Cmd+Enter</code>.</p>
+<p><b>ChatGPT EDU</b> See the CES/EDU workspace after signing in.</p>
+<p><b>Codex</b> Open the Codex sidebar and explain the first test without changing it.</p>
+</div>
+</section>
+</section>
+
+<section class="tab-panel" id="r-panel" role="tabpanel" aria-labelledby="r-tab" hidden>
+<h2>R packages and libraries</h2>
+<p>R includes many basic functions when you install it. A <strong>package</strong> is an add-on containing functions, documentation, and sometimes data. A package gives R extra abilities, such as making graphs.</p>
+<p>The word <strong>library</strong> can mean the collection of packages installed on your computer. In this course, you will also see <code>library()</code>, which is a function that loads an installed package so you can use it during your current R session. Your current session lasts from opening R until you close or restart it.</p>
+
+<div class="callout">
+<b>Install once, load each session</b>
+<p>Use <code>install.packages()</code> to install a package on your computer. You usually do this once. Use <code>library()</code> each time you start a new R session and need that package.</p>
+</div>
+
+<h2>Install a package</h2>
+<p>Open the R Console in R or Positron. Click in the Console, paste the command below, and press Enter. Do not put this command in the middle of your analysis.</p>
+<pre><code>install.packages("ggplot2")</code></pre>
+<p>R may ask you to choose a <strong>CRAN mirror</strong>. A mirror is a download location for the package. Choose a location near you, or accept the recommended choice. Wait until R finishes before typing the next command.</p>
+
+<h2>Load a package</h2>
+<p>After installation, load the package in the R Console:</p>
+<pre><code>library(ggplot2)</code></pre>
+<p>This makes the package&rsquo;s functions available during the current session. The function <code>ggplot()</code> creates the visualizations used in this course.</p>
+
+<h2>Install the course packages</h2>
+<p>STAT 225 uses <code>ggplot2</code> for visualizations and <code>dplyr</code> for a few simple data-frame changes. A data frame is R&rsquo;s table-like format for data. Install each package once:</p>
+<pre><code>install.packages("ggplot2")<br>install.packages("dplyr")</code></pre>
+<p>At the beginning of an analysis session, load the packages you need:</p>
+<pre><code>library(ggplot2)<br>library(dplyr)</code></pre>
+<p>You may hear the term <strong>verb</strong> later. In dplyr, a verb is a named action such as <code>filter()</code>, <code>select()</code>, or <code>summarise()</code>.</p>
+
+<h2>Check whether a package is available</h2>
+<p>This command checks whether ggplot2 is installed and reports its version number:</p>
+<pre><code>packageVersion("ggplot2")</code></pre>
+<p>You should see a version number printed in the Console. If R says the package is not available, run the <code>install.packages()</code> command again. If you see a different error, copy the complete error message and ask Codex to explain it without changing your code yet. Do not include private information in the error message.</p>
+
+<div class="prompt">
+<span>GOOD HABIT</span>
+<p>Keep installation commands separate from analysis code. Your analysis should show the packages you load and the simple functions you use so another student can reproduce your work.</p>
+</div>
+</section>
+
+<script>
+document.querySelectorAll('.start-tab').forEach(function (tab) {
+  tab.addEventListener('click', function () {
+    document.querySelectorAll('.start-tab').forEach(function (otherTab) {
+      otherTab.classList.remove('active');
+      otherTab.setAttribute('aria-selected', 'false');
+    });
+    document.querySelectorAll('.tab-panel').forEach(function (panel) {
+      panel.hidden = true;
+    });
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = false;
+  });
+});
+</script>
+</main>
+
+<footer>
+<span>STAT 225 - GETTING STARTED</span>
+<span><a href="unit-1.html">Next: Unit 1 &rarr;</a></span>
+</footer>

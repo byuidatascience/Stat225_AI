@@ -1,0 +1,40 @@
+---
+title: 'Designing the Study 1: Research Questions and Inference'
+execute:
+  echo: true
+  error: true
+  warning: false
+knitr:
+  opts_chunk:
+    message: false
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---
+
+# Purpose
+
+This activity helps you turn a broad topic into a research question that can be answered with data.
+
+## 1. Start with a topic
+
+Choose one topic that interests you. Examples include sleep, stress, wildlife habitat, exercise, social media, study habits, or water quality.
+
+Write your topic:
+
+## 2. Write a research question
+
+Write one question that could be answered by collecting data. A good research question identifies the group you want to understand and what you want to learn about that group.
+
+Your research question:
+
+## 3. Identify the population and sample
+
+- **Population:** What full group do you want your conclusion to describe?
+- **Sample:** Which individuals, places, or things would actually provide the data?
+- **Inference space:** How far could your results reasonably generalize?
+
+## 4. Think critically
+
+What members of the population might be missing from your sample? What could be different about the people or items that are easier to reach?

@@ -1,0 +1,58 @@
+---
+title: 'Designing the Study 3: Observational Study or Experiment?'
+execute:
+  echo: true
+  error: true
+  warning: false
+knitr:
+  opts_chunk:
+    message: false
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---
+
+# Purpose
+
+This activity helps you distinguish between observing conditions and assigning conditions.
+
+For each study, decide whether it is an **observational study** or a **designed experiment**. Explain your answer using the words *assign*, *treatment*, or *observe*.
+
+## Study A: Sleep and exam scores
+
+Researchers ask students how many hours they slept before an exam and record their exam scores. The researchers do not tell students how much to sleep.
+
+**Type of study:**
+
+**Explanation:**
+
+## Study B: A study-skills workshop
+
+Researchers randomly assign some students to attend a study-skills workshop and assign other students to use the usual study materials. They compare exam scores.
+
+**Type of study:**
+
+**Explanation:**
+
+## Study C: Wildlife temperature records
+
+Researchers use GPS collar records and weather records to compare elk movement on warmer and cooler days. They do not control the weather or assign elk to a temperature.
+
+**Type of study:**
+
+**Explanation:**
+
+## Study D: Water-treatment comparison
+
+Researchers randomly assign water samples to receive one of two treatment methods. They measure the amount of bacteria after treatment.
+
+**Type of study:**
+
+**Explanation:**
+
+## Critical thinking
+
+Choose one observational study above. What association might it show? Why would it be inappropriate to say that one variable caused the other to change?
+
+Choose one experiment above. What causal question could random assignment help answer?

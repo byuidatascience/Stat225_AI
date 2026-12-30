@@ -1,0 +1,66 @@
+---
+title: 'Designing the Study 2: Sampling Schemes'
+execute:
+  echo: true
+  error: true
+  warning: false
+knitr:
+  opts_chunk:
+    message: false
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---
+
+# Purpose
+
+This activity helps you choose a sampling method and recognize when a sample may not represent its population.
+
+For each situation, identify the most appropriate sampling scheme from this list: **simple random**, **stratified**, **cluster**, **systematic**, or **convenience**.
+
+For each “Why does it fit?” response, do more than repeat the name of the method. Point to the action the researcher took that identifies the method. For example: “This is a simple random sample because the researcher has a complete list and randomly selects 100 individual students. Each student on the list has a chance to be selected.”
+
+## Situation A
+
+A college wants to survey 100 students. It has a complete list of enrolled students and uses a random number generator to select 100 names.
+
+**Sampling scheme:**
+
+**Why does it fit?** Explain which detail in the situation matches the definition of this sampling scheme. You can begin: “This is a ___ sample because the researcher ___.”
+
+## Situation B
+
+A wildlife manager divides a forest into north, central, and south regions. The manager randomly selects several deer from each region.
+
+**Sampling scheme:**
+
+**Why does it fit?** Explain which detail in the situation matches the definition of this sampling scheme. You can begin: “This is a ___ sample because the researcher ___.”
+
+## Situation C
+
+A researcher randomly selects four residence halls and surveys every resident in those halls.
+
+**Sampling scheme:**
+
+**Why does it fit?** Explain which detail in the situation matches the definition of this sampling scheme. You can begin: “This is a ___ sample because the researcher ___.”
+
+## Situation D
+
+A researcher chooses a random starting point on a list of patients and then selects every tenth patient.
+
+**Sampling scheme:**
+
+**Why does it fit?** Explain which detail in the situation matches the definition of this sampling scheme. You can begin: “This is a ___ sample because the researcher ___.”
+
+## Situation E
+
+A student asks the first 30 people they see in the student center.
+
+**Sampling scheme:**
+
+**Why might this sample be biased?** Explain who is easy to reach and who might be missing. You can begin: “This sample might be biased because the people ___ are more likely to be included, while ___ might be missing.”
+
+## Design question
+
+Choose one situation and describe one change that would make the sample more representative of its population.

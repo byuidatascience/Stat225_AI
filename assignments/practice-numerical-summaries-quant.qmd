@@ -1,0 +1,14 @@
+---
+title: 'Practice: Numerical Summaries (Quant.)'
+execute:
+  echo: true
+  error: true
+  warning: false
+knitr:
+  opts_chunk:
+    message: false
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---

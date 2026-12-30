@@ -1,0 +1,112 @@
+---
+title: 'Designing the Study 5: Comprehensive Application'
+execute:
+  echo: true
+  error: true
+  warning: false
+knitr:
+  opts_chunk:
+    message: false
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---
+
+# Design a complete statistical study
+
+In this activity, you will design a study from beginning to end. Choose a topic connected to your interests, major, work, community, or a question you genuinely want to understand.
+
+## 1. Research question
+
+Write a specific research question that could be answered with data. Avoid questions that can be answered only with an opinion.
+
+**My research question:**
+
+## 2. Population
+
+Define the population you want to understand. Be specific about who, what, or where is included.
+
+**My population:**
+
+## 3. Sampling plan
+
+Describe how you would select a representative sample from your population.
+
+- What is the sampling unit? For example, a person, animal, household, stream, or plant.
+- Which sampling scheme would you use: simple random, stratified, cluster, or systematic?
+- How would you carry out the selection in real life?
+- Why would this plan help the sample represent the population?
+- Who might still be missing or less likely to be selected?
+
+**My sampling plan:**
+
+## 4. Observational study or experiment
+
+Decide whether your study would be an observational study or a designed experiment.
+
+**My study type:**
+
+Explain your choice. If it is an experiment, describe the treatment group, comparison or control group, and how you would randomly assign participants. If it is observational, explain what conditions you would observe without assigning them.
+
+**My explanation:**
+
+## 5. Data collection plan
+
+List every variable you would collect. For each variable, explain what it measures and identify it as **categorical** or **quantitative**. If a quantitative variable has units, include them.
+
+For each variable, answer the three questions below.  
+
+**Variable 1:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 2:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 3:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 4:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 5:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+**Variable 6:**
+
+- What would be recorded?
+- What type of variable is it: categorical or quantitative?
+- What are the units or possible categories?
+
+## 6. Data that are not available
+
+What information would you want to collect that is not already available in existing records or datasets? Why could that information matter?
+
+**Additional data I would collect:**
+
+## 7. Inference space and limitations
+
+State what population or setting your results could reasonably describe. Then identify one limitation, possible source of bias, or alternative explanation.
+
+**My inference space:**
+
+**One limitation or source of bias:**
+
+## Final design summary
+
+In one paragraph, explain how your research question, population, sampling plan, study type, and variables fit together. A reader should be able to understand what you would study, how you would collect the data, and what conclusion you could reasonably make.

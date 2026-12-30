@@ -1,0 +1,15 @@
+project:
+  type: website
+  output-dir: ../docs
+
+website:
+  title: "STAT 225 - Introductory Statistics"
+
+format:
+  html:
+    css: ../docs/styles.css
+    embed-resources: true
+    title-block-style: none
+    toc: false
+    code-fold: false
+    anchor-sections: false

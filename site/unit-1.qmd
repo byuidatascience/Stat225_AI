@@ -1,0 +1,157 @@
+---
+title: "Unit 1 - Statistical design"
+---
+
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">S</span><span>STAT 225</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="getting-started.html">Getting started</a>
+<a class="active" href="unit-1.html">Unit 1 - Design</a>
+<a href="unit-2.html">Unit 2 - Data</a>
+</nav>
+</header>
+
+<main class="lesson">
+<div class="lesson-kicker">UNIT 01 - STATISTICAL DESIGN</div>
+<h1>Design comes<br><em>before</em> data.</h1>
+<p class="lesson-intro">Statistics is a process for turning a question into evidence. Before we calculate a mean or draw a graph, we need to understand who was studied, how the data were collected, and what conclusions the design can support.</p>
+
+<section>
+<h2>The Statistical Process</h2>
+<p>We will return to these five steps throughout the course. Each step depends on the choices made before it.</p>
+<div class="workflow">
+<div><span>01</span><b>Design the study</b><p>State a research question, identify the population, and plan the data collection.</p></div>
+<div><span>02</span><b>Collect data</b><p>Observe or measure a sample using a sampling or assignment method.</p></div>
+<div><span>03</span><b>Describe the data</b><p>Use numerical summaries and graphs to make the evidence visible.</p></div>
+<div><span>04</span><b>Make inferences</b><p>Use the sample to reason about a population, while acknowledging uncertainty.</p></div>
+<div><span>05</span><b>Take action</b><p>Use the evidence to make a decision, recommendation, or next research plan.</p></div>
+</div>
+<div class="callout"><b>A memory aid</b><p><strong>Daniel Can Discern More Truth:</strong> Design, Collect, Describe, Make inferences, Take action.</p></div>
+</section>
+
+<section>
+<h2>Daniel's experiment: a study design story</h2>
+<p>After taking Israel captive, Babylon's King Nebuchadnezzar asked his chief officer to bring Israelite children who were well favoured, and skillful in all wisdom, and cunning in knowledge, and understanding science to stand in the king's palaces [(Daniel 1:4)](https://www.churchofjesuschrist.org/scriptures/ot/dan/1.4?lang=eng#3){target="_blank"}.  To aid their preparation, Nebuchadnezzar planned to feed them his meat and wine for three years [(Daniel 1:5)](https://www.churchofjesuschrist.org/scriptures/ot/dan/1.5?lang=eng#4){target="_blank"}.
+<p>
+<p>Daniel did not want to defile himself by partaking of the king's meat and wine. He asked permission to eat pulse[^1] and drink water instead. His supervisor, Melzar, was afraid to displease the king. He thought that after eating pulse and water, the selected Israelites would look worse than their peers, and he would be punished [(Daniel 1:8-10)](https://www.churchofjesuschrist.org/scriptures/ot/dan/1.8-10?lang=eng#3){target="_blank"}.<p>
+
+<p>With an understanding of the background of the situation, Daniel proposed an experiment. He said, Prove thy servants, I beseech thee, ten days; and let them give us pulse to eat, and water to drink. Then let our countenances be looked upon before thee, and the countenance of the children that eat of the portion of the king's meat: and as thou seest, deal with thy servants [(Daniel 1:12-13.)](https://www.churchofjesuschrist.org/scriptures/ot/dan/1.12-13?lang=eng#3){target="_blank"}.  In short, Daniel's implied research question can be stated as: Will those who eat pulse and drink water appear healthier than those who eat the king's meat and drink his wine? Melzar agreed to the experiment.</p>
+
+<p>Who exactly is the population? How were the participants selected? What does “healthier” mean, and how would we measure it? What other explanations could affect the result?</p>
+<div class="prompt"><span>DESIGN CHECK</span><p>Write the research question, proposed hypothesis, treatment, comparison group, response variable, and inference space for this study.</p></div>
+</section>
+
+<section>
+<h2>Core vocabulary</h2>
+<div class="vocab-grid">
+<div><b>Population</b><p>The full group we want to understand.</p><small>Who is the target of the conclusion?</small></div>
+<div><b>Sample</b><p>The units actually observed.</p><small>Who made it into the data?</small></div>
+<div><b>Variable</b><p>A characteristic recorded for each unit.</p><small>What was measured, and how?</small></div>
+<div><b>Inference space</b><p>The population or setting our evidence can reasonably speak about.</p><small>How far can the conclusion travel?</small></div>
+</div>
+</section>
+
+<section>
+<h2>Design of studies</h2>
+<p>Most studies are observational studies or experiments. In an <strong>observational study</strong>, researchers observe and record what happens without assigning a treatment. In an <strong>experiment</strong>, researchers impose or assign conditions and compare the resulting responses.</p>
+<p>Experiments often use treatment and control groups. Random assignment helps make the groups similar on average and supports causal reasoning about the assigned treatment. Random sampling is a different idea: it helps a sample represent a broader population. A study can have one, both, or neither of these forms of randomness.</p>
+
+<p>Good experiments include random sampling and random assignment. Random sampling helps ensure that the sample represents the population, while random assignment helps create comparable treatment and control groups.</p>
+
+<section class="study-example">
+<h3>Designed Experiments</h3>
+
+<p>In a <strong>designed experiment</strong>, researchers manipulate the conditions that the participants experience. They often do this by randomly assigning subjects to one of two groups, a &quot;treatment&quot; group (sometimes called the <em>experimental group</em>) and a &quot;control&quot; group (though this could be a second treatment group instead of a control group). The experiment is typically conducted by applying some kind of treatment to the subjects in the treatment group and observing the effect of the treatment. Those in the control group do not receive the treatment and are also observed. In this way researchers can determine the effects of the treatment by comparing the treatment group results to the control group results. The following example illustrates the use of these two groups.</p>
+
+<h4>Jonas Salk's First Polio Vaccine Trial</h4>
+
+<p>Beginning around 1916 and through the 1950s, a mysterious plague attacked infants and children. Symptoms included excruciating muscle pain and a stiff neck. This illness, which became known as poliomyelitis or simply &quot;polio,&quot; left children disfigured, paralyzed, and sometimes even dead.</p>
+
+<p>While working as a researcher at the University of Pittsburgh School of Medicine, Dr. Jonas E. Salk developed a vaccine that might help prevent the spread of this disease. He conducted what has become one of the most famous designed experiments in history.</p>
+
+<p>In the first Salk trial almost 1.1 million children participated in the study. Even though the sample size was large, flaws in the study design rendered the results useless.</p>
+
+<p>Undaunted, Dr. Salk fixed the problems with the design and enrolled hundreds of thousands of additional children for the second phase of his study. In all, over 1.8 million infants and children participated in this experiment, making it the largest drug trial to date.</p>
+</section>
+
+<div class="callout"><b>Keep the questions separate</b><p>Random assignment helps answer “Did the treatment cause a difference?” Random sampling helps answer “Who can this result describe?”</p></div>
+</section>
+
+<section>
+<section>
+<h2>Observational Studies</h2>
+
+<p>In an <strong>observational study</strong> researchers observe the responses of the individuals, without controlling the conditions experienced by the individuals. Therefore, they do not assign the participants to treatment or control groups.</p>
+
+<p>In this definition, <em>observe</em> means that researchers collect information about what happens. It does not necessarily mean that a researcher watches each individual directly. Researchers may use surveys, records, sensors, or information that already exists.</p>
+
+<div class="vocab-grid">
+<div>
+<b>Example 1: Student survey</b>
+<p>Researchers ask college students how many hours they sleep and how stressed they feel. The researchers record the answers but do not assign students to sleep more or less.</p>
+<small>Data source: survey responses</small>
+</div>
+
+<div>
+<b>Example 2: Wildlife records</b>
+<p>Wildlife managers compare deer movement with temperature using GPS collar records collected during normal animal activity. They do not assign deer to different temperatures or movement routes.</p>
+<small>Data source: existing tracking records</small>
+</div>
+
+<div>
+<b>Example 3: Medical records</b>
+<p>Researchers compare recovery times for patients who chose different treatments at a clinic. The researchers use medical records, but they did not assign patients to the treatments.</p>
+<small>Data source: existing medical records</small>
+</div>
+</div>
+
+<div class="prompt"><span>STUDY DESIGN CHECK</span><p>For each example, identify the population, sample, response variable, and information that is missing. Could the researchers describe an association? Could they claim that one variable caused another to change?</p></div>
+</section>
+
+<section>
+<h2>Random sample schemes</h2>
+Samples should reflect the population as closely as possible.  Randomization helps ensure that the sample is representative of the population.  There are 4 main types of random sampling schemes: simple random, stratified, cluster, and systematic.  
+
+<p><strong>Simple random sample:</strong> every group of the planned size has the same chance of selection.  All units are labeled and selected randomly, like putting everyone's name in a hat and drawing names.</p>
+<p><strong>Stratified random sample:</strong> divide the population into meaningful groups, then randomly sample within each group. Stratified sampling works well when the items within each stratum are similar and tend to differ from one stratum to another. It's like having 5 hats, one for each stratum, and randomly drawing names from each hat.</p>
+<p><strong>Cluster sample:</strong> randomly select groups, then collect data from units in the selected groups. This is useful when the population is naturally divided into clusters and it is impractical to sample individuals from all clusters. Unlike stratified sampling, where the goal is to represent each stratum proportionally, cluster sampling aims to represent the population by randomly selecting entire clusters.  It's like having 100 hats, one for each cluster, randomly selecting a few hats, and then using all the names in the hats as part of your sample.</p>
+<p><strong>Systematic sample:</strong> choose a random starting point and then every <em>k</em>th unit from an ordered list. This is efficient and easy to implement, but it can introduce bias if there is a hidden pattern in the list. It's like having a single hat with everyone's name in it, randomly picking a starting name, and then taking every <em>k</em>th name after that until we go through the whole hat.</p>
+<p><strong>Convenience sample*:</strong> select units that are easy to reach. This is not a random sampling scheme and can introduce bias.</p>
+
+<p>_*Convenience samples are not random and can introduce bias.</p>
+<div class="callout"><b>Remember</b><p>The word <em>random</em> describes the selection process, not whether the data look messy. A random sample can still be unlucky; its chance of selection is known.</p></div>
+</section>
+
+<section>
+<h2>Bias and missing voices</h2>
+<p>Convenience samples, voluntary response samples, undercoverage, and nonresponse can all make the sample differ from the population. A large sample does not automatically fix a biased design.</p>
+<div class="prompt"><span>TRY THIS</span><p>A college asks only students who visit the recreation center whether students exercise regularly. What population can the answer represent? Who is missing? What data would you collect that are not available?</p></div>
+</section>
+
+<section>
+<h2>Variable types</h2>
+
+<p>In this class we will use the broad definitions of variable types: categorical and quantitative.</p>
+<div class="type-row">
+<div><span class="type-dot categorical"></span><div><b>Categorical</b><p>Labels or groups, such as major, treatment group, or residence type.</p></div></div>
+<div><span class="type-dot quantitative"></span><div><b>Quantitative</b><p>Numerical measurements where arithmetic has meaning, such as commute time or number of credits.</p></div></div>
+</div>
+<p>Before analyzing, ask whether a number is truly quantitative. A student ID or telephone area code may contain digits but function as a categorical label.</p>
+</section>
+
+<section class="studio">
+<div class="lesson-kicker">DESIGN STUDIO</div>
+<h2>Redesign a study.</h2>
+<p>Choose a dataset or study reported in the news. State the population and observed sample, name the selection or assignment method, identify one likely limitation, describe how you would redesign the study, list one variable you wish had been collected, and state the inference space.</p>
+</section>
+
+<section>
+<p class="source-note">This lesson is adapted from <a href="https://byuistats.github.io/Stat_225_Course/1-Getting_Started/1-5-1-Reading-Stat_Process.html">The Statistical Process</a> in the BYU-Idaho STAT 225 course materials.</p>
+</section>
+</main>
+
+<footer>
+<span>STAT 225 - UNIT 01</span>
+<span><a href="unit-2.html">Next: Data to evidence &rarr;</a></span>
+</footer>
